@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Find Your Doctor</title>
+  <link rel="stylesheet" href="pro.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="logo-section">
+      <div class="logo-icon">
+        <img src="doc-logo.png" alt="doctor">
+      </div>
+      <div>
+        <h1>Find Your Doctor</h1>
+        <p>Search & Book Specialists Near You</p>
+      </div>
+    </div>
+
+    <div class="user-section">
+      <span class="icon"><i class="fa-regular fa-bell"></i></span>
+      <span class="icon"><i class="fa-regular fa-comment-dots"></i></span>
+      <div class="profile">
+        <img src="https://randomuser.me/api/portraits/men/32.jpg">
+        <span>Hello,Patient ▾</span>
+      </div>
+    </div>
+  </header>
+
+  <section class="topbar">
+    <div class="topbar-container">
+      <div class="location">
+        <span><img src="location.png" alt="location"></span>
+        <div class="hospital">
+          <strong>Location</strong>
+          <p>Madurai, India </p>
+        </div>
+      </div>
+      <div class="buttons">
+        <button class="change-btn">Change</button>
+      </div>
+    </div>
+    <div class="topbar-container">
+      <div class="hospital">
+        <strong>Hospital</strong>
+        <p>Apollo Hospital</p>
+      </div>
+    </div>
+    <div class="topbar-container">
+      <div class="hospital">
+        <strong>Type Of Hospital</strong>
+        <div class="hosp-option">
+          <div class="option">ALL</div>
+          <div class="option">Multi Speciality</div>
+          <div class="option">Single Speciality</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="main">
+
+    <div class="left-content">
+
+      <div class="categories">
+        <button class="category active" data-category="Cardiology">
+          <strong>Cardiology</strong><br>
+          <span>25 Doctors</span>
+        </button>
+        <button class="category" data-category="General Physician">
+          <strong>General Physician</strong><br>
+          <span>40 Doctors</span>
+        </button>
+        <button class="category" data-category="Pediatrics">
+          <strong>Pediatrics</strong><br>
+          <span>18 Doctors</span>
+        </button>
+        <button class="category" data-category="Gynecology">
+          <strong>Gynecology</strong><br>
+          <span>22 Doctors</span>
+        </button>
+        <button class="category" data-category="Orthopedics">
+          <strong>Neurology</strong><br>
+          <span>20 Doctors</span></button>
+      </div>
+
+      <div class="controls">
+        <input type="text" id="searchInput" placeholder="Search by Doctor Name">
+        <select id="sortSelect">
+          <option value="recommended">Sort By: Recommended</option>
+          <option value="fee">Lowest Fee</option>
+          <option value="experience">Most Experience</option>
+        </select>
+      </div>
+
+      <div id="doctorContainer"></div>
+
+    </div>
+
+    <aside class="sidebar">
+
+      <div class="map-card">
+        <iframe src="https://www.google.com/maps?q=Madurai,India&output=embed" loading="lazy">
+        </iframe>
+        <div class="buttons">
+          <button class="map-btn">View on Map</button>
+        </div>
+      </div>
+
+      <div class="filters">
+        <h3>Filters</h3>
+
+        <div class="filter-group">
+          <h4>Specialization</h4>
+          <label><input type="checkbox" value="Cardiology" checked> Cardiology</label>
+          <label><input type="checkbox" value="General Physician"> General Physician</label>
+          <label><input type="checkbox" value="Pediatrics"> Pediatrics</label>
+          <label><input type="checkbox" value="Gynecology"> Gynecology</label>
+          <label><input type="checkbox" value="Orthopedics"> Orthopedics</label>
+        </div>
+
+        <div class="filter-group">
+          <h4>Experience</h4>
+          <input type="range" min="0" max="20" value="20" id="expRange">
+          <p id="expValue">0 - 20+ Years</p>
+        </div>
+        <div class="buttons">
+          <button class="search-btn">Search Doctors</button>
+        </div>
+      </div>
+
+    </aside>
+
+  </div>
+
+  <!-- Modal -->
+  <div class="modal" id="bookingModal">
+    <div class="modal-content">
+      <h2>Appointment Confirmed</h2>
+      <p id="confirmationText"></p>
+      <button onclick="closeModal()">Close</button>
+    </div>
+  </div>
+
+  <script src="pro.js"></script>
+</body>
+
+</html>
+<div class="doctor-card">
+
+<img src="doctor.jpg" class="docimg">
+
+<div class="doc-details">
+
+<h2>Dr. R. Kumar</h2>
+
+<p>Cardiology | 8+ Years</p>
+
+<p>Consultation Fee: ₹800</p>
+
+<div class="time">
+
+<button>10:00 AM</button>
+<button>11:30 AM</button>
+<button>01:00 PM</button>
+<button>04:30 PM</button>
+
+</div>
+
+</div>
+
+<button class="book-btn">Book Appointment</button>
+
+</div>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Healthcare Login</title>
+
+<link rel="stylesheet" href="login.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="login-box">
+
+<h2>Healthcare Login</h2>
+
+<form>
+
+<div class="input-group">
+<input type="text" placeholder="Email or Mobile Number" required>
+</div>
+
+<div class="input-group">
+<input type="password" placeholder="Enter Password" required>
+</div>
+
+<h3>Select Role</h3>
+
+<div class="role-container">
+
+<input type="radio" id="patient" name="role" required>
+<label for="patient" onclick="window.location.href='donateblood.html'">Patient</label>
+<input type="radio" id="doctor" name="role">
+<label for="doctor">Doctor</label>
+
+<input type="radio" id="clinic" name="role">
+<label for="clinic">Clinic</label>
+
+<input type="radio" id="police" name="role">
+<label for="police">Police</label>
+
+</div>
+
+<button type="submit">Login</button>
+
+</form>
+
+</div>
+<script>
+document.querySelector("form").addEventListener("submit", function(e) {
+e.preventDefault();
+
+let role = document.querySelector('input[name="role"]:checked').id;
+
+if(role === "patient"){
+window.location.href = "patient-dashboard.html";
+}
+
+else if(role === "doctor"){
+window.location.href = "doctor-dashboard.html";
+}
+
+else if(role === "clinic"){
+window.location.href = "clinic-dashboard.html";
+}
+
+else if(role === "police"){
+window.location.href = "police-dashboard.html";
+}
+
+});
+</script>
+</body>
+
+</html>
